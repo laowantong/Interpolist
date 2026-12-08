@@ -1,0 +1,4 @@
+include interpolist_test.py
+include scripts/generate_figures.py
+recursive-include docs/figures *.png
+recursive-include examples *.py
